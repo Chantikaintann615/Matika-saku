@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="74" y1="0" x2="1088" y2="514" gradientUnits="userSpaceOnUse"><stop stop-color="#10284D"/><stop offset="1" stop-color="#174D73"/></linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0v44" stroke="#D9F4FF" stroke-opacity=".11" stroke-width="1.5"/></pattern>
+    <linearGradient id="area" x1="720" y1="130" x2="1000" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#37D5E5" stop-opacity=".27"/><stop offset="1" stop-color="#37D5E5" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="520" rx="30" fill="url(#bg)"/><rect width="1200" height="520" rx="30" fill="url(#grid)"/>
+  <circle cx="1040" cy="78" r="185" fill="#6C5CE7" fill-opacity=".14"/><circle cx="110" cy="500" r="185" fill="#32D3DC" fill-opacity=".08"/>
+  <rect x="570" y="55" width="560" height="408" rx="24" fill="#0A1B35" fill-opacity=".48" stroke="#D7F5FF" stroke-opacity=".25" stroke-width="2"/>
+  <path d="M620 405H1081M650 433V86" stroke="#E8F7FF" stroke-opacity=".78" stroke-width="3" stroke-linecap="round"/>
+  <path d="m650 405 380-282v282H650Z" fill="url(#area)"/>
+  <path d="M670 379 1040 115" stroke="#51E1E8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M665 139 1050 380" stroke="#FFCB72" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="848" cy="252" r="13" fill="#fff" stroke="#7F6AFF" stroke-width="7"/>
+  <path d="M848 252v153m0-153H650" stroke="#fff" stroke-opacity=".42" stroke-width="2" stroke-dasharray="7 8"/>
+  <text x="1062" y="414" fill="#E8F7FF" font-family="Arial,sans-serif" font-size="19" font-weight="700">x</text><text x="627" y="83" fill="#E8F7FF" font-family="Arial,sans-serif" font-size="19" font-weight="700">y</text>
+  <rect x="778" y="271" width="140" height="34" rx="17" fill="#101F3C" fill-opacity=".9"/><text x="848" y="294" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">titik solusi</text>
+  <text x="64" y="100" fill="#9BF5F1" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">DUA PERSAMAAN · SATU TITIK TEMU</text>
+  <text x="62" y="160" fill="#fff" font-family="Arial,sans-serif" font-size="46" font-weight="800">SPLDV</text>
+  <text x="64" y="204" fill="#D7EAF5" font-family="Arial,sans-serif" font-size="21">Temukan solusi dari perpotongan</text>
+  <text x="64" y="235" fill="#D7EAF5" font-family="Arial,sans-serif" font-size="21">dua garis pada bidang koordinat.</text>
+  <rect x="64" y="286" width="350" height="58" rx="16" fill="#fff" fill-opacity=".1" stroke="#6AE6EB" stroke-opacity=".5"/>
+  <text x="90" y="324" fill="#8BF0EE" font-family="monospace" font-size="23" font-weight="700">y = 2x + 1</text><text x="260" y="324" fill="#FFD58A" font-family="monospace" font-size="23" font-weight="700">y = −x + 7</text>
+  <path d="M66 388h350" stroke="#fff" stroke-opacity=".25" stroke-width="2"/><circle cx="82" cy="425" r="7" fill="#54DDE4"/><text x="101" y="432" fill="#D8E6F2" font-family="Arial,sans-serif" font-size="18">Titik potong memenuhi keduanya</text>
+</svg>

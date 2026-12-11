@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="52" y1="20" x2="1120" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#152B55"/><stop offset="1" stop-color="#5138B9"/></linearGradient>
+    <linearGradient id="small" x1="440" y1="204" x2="650" y2="410" gradientUnits="userSpaceOnUse"><stop stop-color="#69E5F2"/><stop offset="1" stop-color="#3998E8"/></linearGradient>
+    <linearGradient id="large" x1="717" y1="112" x2="1052" y2="442" gradientUnits="userSpaceOnUse"><stop stop-color="#D7B5FF"/><stop offset="1" stop-color="#9B73F4"/></linearGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#fff" fill-opacity=".13"/></pattern>
+  </defs>
+  <rect width="1200" height="520" rx="30" fill="url(#bg)"/><rect width="1200" height="520" rx="30" fill="url(#dots)"/>
+  <circle cx="1010" cy="80" r="170" fill="#9B73F4" fill-opacity=".12"/><circle cx="168" cy="455" r="190" fill="#34D6E7" fill-opacity=".08"/>
+  <path d="m418 397 125-177 129 177H418Z" fill="url(#small)" fill-opacity=".9" stroke="#C9F8FF" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m697 397 170-241 176 241H697Z" fill="url(#large)" fill-opacity=".86" stroke="#F0DFFF" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m489 297 18 13m194-13-19 13m68-23 22 16m259-17-22 16" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M408 425h282M690 425h369" stroke="#fff" stroke-opacity=".34" stroke-width="2" stroke-dasharray="8 10"/>
+  <rect x="478" y="438" width="152" height="38" rx="19" fill="#0E2145" fill-opacity=".72"/><text x="554" y="463" fill="#E8FBFF" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle">skala 1 : 1</text>
+  <rect x="797" y="438" width="152" height="38" rx="19" fill="#0E2145" fill-opacity=".72"/><text x="873" y="463" fill="#F6EEFF" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle">skala 1 : 2</text>
+  <text x="62" y="100" fill="#B6F5FF" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">BENTUK SAMA · UKURAN BERBEDA</text>
+  <text x="62" y="160" fill="#fff" font-family="Arial,sans-serif" font-size="42" font-weight="800">Kesebangunan</text>
+  <text x="64" y="198" fill="#D7DDF5" font-family="Arial,sans-serif" font-size="20">Perbandingan sisi bersesuaian tetap</text>
+  <path d="M76 260h192m-165 39h165m-137 39h137" stroke="#78DDEB" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
+</svg>

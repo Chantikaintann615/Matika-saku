@@ -1,0 +1,18 @@
+Topik: SPLDV
+Subtopik: Metode grafik
+
+1. Garis y = 2x + 1 dan y = -x + 7 berpotongan di titik berapa?
+A. (1, 3)
+B. (2, 5)
+C. (3, 2)
+D. (5, 2)
+Kunci: B
+Pembahasan: Samakan kedua persamaan: 2x + 1 = -x + 7, sehingga 3x = 6 dan x = 2. Substitusikan x = 2 ke y = 2x + 1, diperoleh y = 5. Jadi titik potongnya adalah (2, 5).
+
+2. Solusi dari x + y = 5 dan x - y = 1 adalah ...
+A. (2, 3)
+B. (3, 2)
+C. (1, 4)
+D. (4, 1)
+Kunci: B
+Pembahasan: Jumlahkan kedua persamaan sehingga 2x = 6 dan x = 3. Substitusikan ke x + y = 5, maka y = 2. Jadi solusinya adalah (3, 2).
